@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">MeshForge 3D</string>
+    <string name="studio_tagline">Image-to-3D AI Rekonstruksiya</string>
+    <string name="pick_photo">Rasm yuklash</string>
+    <string name="change_photo">Yangi rasm</string>
+    <string name="generate_3d">3D Model yaratish</string>
+    <string name="retry">Qayta urinish</string>
+    <string name="export_model">Export</string>
+    <string name="model_info">Model Info</string>
+    <string name="topology_label">Topology</string>
+    <string name="topology_triangle">Triangle</string>
+    <string name="faces_label">Faces</string>
+    <string name="vertices_label">Vertices</string>
+    <string name="parts_label">Parts</string>
+    <string name="download_glb">Download .GLB</string>
+    <string name="download_gltf">Download .GLTF</string>
+    <string name="glb_desc">Binary 3D model • Blender, Unity, Roblox Studio, Three.js</string>
+    <string name="gltf_desc">JSON 3D format • Web &amp; muharrirlar uchun ochiq sxema</string>
+    <string name="original_photo">Original rasm</string>
+    <string name="close">Yopish</string>
+    <string name="reset_camera">Kamerani tiklash</string>
+    <string name="replay_anim">Animatsiya</string>
+    <string name="share_model">Ulashish</string>
+    <string name="auto_rotate">Avto-aylanish</string>
+    <string name="cd_original_preview">Original rasmni kattalashtirib ko\'rish</string>
+    <string name="cd_close_dialog">Oynani yopish</string>
+    <string name="cd_new_photo">Yangi rasm tanlash</string>
+    <string name="cd_reset_view">3D ko\'rinishni tiklash</string>
+    <string name="cd_replay_animation">Rekonstruksiya animatsiyasini qayta ko\'rish</string>
+    <string name="cd_app_logo">MeshForge 3D logotipi</string>
+</resources>

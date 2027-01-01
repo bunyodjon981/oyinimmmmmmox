@@ -1,0 +1,6 @@
+{
+  "name": "MeshForge 3D",
+  "description": "Image-to-3D AI reconstruction studio powered by Gemini vision and interactive Three.js PBR rendering with .GLB and .GLTF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
